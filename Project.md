@@ -1,12 +1,15 @@
 # Work in Progress!! Sorry for the inconvenience!!
 
 ### Problem Statement:
+***
 We all love traveling, exploring new places, learning new language, cherishing new gourmets, understanding arts and cultures of different community and countries. But even with a great effort and research while planning for our trips, we always miss out some or the other things. As it is said "Always travel like a *local*", and the best way to do so is to travel with someone who lives in that place. There is need of a platform which connects travelers with local community who are eager to help them explore every bit of there home.
 
 ### Proposed Solution:
+***
 This project is a web application which will help travelers to connect with people who live in places where they wants to travel. This web application will make use of location API's which will help travelers to select places for there next trip based on there interests and will provide them with list of locals who would love to help them to make their trip memorable and a great experience. This application will also use Facebook API to connect a travelers with their friends and checkout their trips, experiences and future plans. Travelers can also invite their friends to join them. Also, travelers and hosts can provide feedback about each other which will be accessible to other travelers/hosts which will help them in choosing their next trip's host/guest.
 
 ### Human Users:
+***
 #### *1. Admin*
 ##### Goals:
 * Update or delete users (travelers/hosts)
@@ -50,6 +53,7 @@ This project is a web application which will help travelers to connect with peop
 *
 
 ### Domain Objects:
+***
 #### *1.*
 * 
 * 
