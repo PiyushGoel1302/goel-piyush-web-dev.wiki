@@ -1,5 +1,3 @@
-# Work in Progress!! Sorry for the inconvenience!!
-
 ### Problem Statement:
 ***
 We all love traveling, exploring new places, learning new language, cherishing new gourmets, understanding arts and cultures of different community and countries. But even with a great effort and research while planning for our trips, we always miss out some or the other things. As it is said "Always travel like a *local*", and the best way to do so is to travel with someone who lives in that place. There is need of a platform which connects travelers with local community who are eager to help them explore every bit of there home.
@@ -21,8 +19,8 @@ This project is a web application which will help travelers to connect with peop
 * Update or delete feedbacks provided by users (travelers/hosts)
 
 ##### Relation with domain objects:
-* 
-* 
+* Update or delete feedbacks provided by users (travelers/hosts)
+* Update or delete messages off users (travelers/hosts)
 
 #### *2. Travelers*
 ##### Goals:
@@ -35,33 +33,33 @@ This project is a web application which will help travelers to connect with peop
 * Follow or invite other travelers
 
 ##### Relation with domain objects:
-* 
-* 
+* Travelers can save places in their wishlist
+* Travelers can provide feedback of places and hosts
 
 #### *3. Hosts*
 ##### Goals:
 * Provide details about their locations, availability and other details
 * Connect with travelers
-* 
+* Invite other hosts
 
 ##### Relation with other users:
 * Provide feedback of travelers
-* 
+* Hosts can invite other hosts
 
 ##### Relation with domain objects:
-* 
-*
+* Hosts can store list of places where they can host
+* Hosts can provide feedback of travelers
 
 ### Domain Objects:
 ***
-#### *1.*
-* 
-* 
+#### *1. Feedback/Review*
+* Travelers can provide feedback of places and hosts
+* Hosts can provide feedback of travelers
 
-#### *2.*
-* 
-* 
+#### *2. Wishlist*
+* Travelers can save places in their wishlist
+* Hosts can provide list of places they can host
 
-#### *3.*
-* 
-* 
+#### *3. Message*
+* Travelers can connect with hosts and other travelers via message
+* Hosts can connect with travelers via message
