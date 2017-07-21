@@ -1,6 +1,6 @@
 ### Problem Statement:
 ***
-We all love traveling, exploring new places, learning new language, cherishing new gourmets, understanding arts and cultures of different community and countries. But even with a great effort and research while planning for our trips, we always miss out some or the other things. As it is said "Always travel like a *local*", and the best way to do so is to travel with someone who lives in that place. There is need of a platform which connects travelers with local community who are eager to help them explore every bit of there home.
+We all love traveling, exploring new places, learning new language, cherishing new gourmets, understanding arts and cultures of different community and countries. But even with a great effort and research while planning for our trips, we always miss out some or the other things. As it is said "Always travel like a *local*", and the best way to do so is to travel with someone who lives in that place. There is a need of a platform which connects travelers with local community who are eager to help them explore every bit of there home.
 
 ### Proposed Solution:
 ***
