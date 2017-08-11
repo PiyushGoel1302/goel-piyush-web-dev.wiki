@@ -7,7 +7,7 @@ insights and recommendations to clients based on data, market condition and busi
 Bangalore, India*.
 While working at *Mu Sigma Inc.* I have worked on projects like *Micro-market analysis*, *Competitor drug uptake analysis*, *Physicians prescribing behavior analysis*, *Revenue driver analysis* etc.
 
-I have also created a search engine which uses crawled data and create index to perform search based on given query for my graduate-level course on *Information Retrieval (CS 6200)*.
+I have also created a search engine which uses crawled data and create an index to perform a search based on given query for my graduate-level course on *Information Retrieval (CS 6200)*.
 
 This repository contains assignments and project for my graduate-level course on *Web Development (CS 5610)*.
 
