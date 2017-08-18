@@ -16,12 +16,24 @@ To test user to domain relation follow these steps:
 3. Search for places of interest by entering a city name (for ex. Boston or Paris)
 4. Now, click on the "Add to wish list" button in front of city name from the search result
 5. Go to "Wish List" tab at the top of the page to see list of all the cities which Alice has on her wish list
+6. Click on "Review" button in front of cities to see and write a review for that city
 ##### OR
 1. Log in as Bob (Username: bob, Password: bob)
 2. Go to "Search Place" Tab at the top of the profile page
 3. Search for places of interest by entering a city name (for ex. Boston or Paris)
 4. Now, click on the "Add to Hosting Cities" button in front of city name from the search result
 5. Go to "Hosting Cities" tab at the top of the page to see list of all the cities which Bob has on his list for hosting
+6. Click on "Review" button in front of cities to see and write a review for that city
+
+### Use Case 3: Domain to Domain relation
+To test domain to domain relation follow these steps:
+1. Log in as Alice (Username: alice, Password: alice)
+2. Go to "Wish List" tab at the top of the profile page to see the list of all the cities which Alice has on her wish list. Click on "Review" button in front of cities to see and write a review for that city
+3. A city can have multiple reviews which will be listed on this page
+##### OR
+1. Log in as Bob (Username: bob, Password: bob)
+2. Go to "Hosting Cities" tab at the top of the profile page to see the list of all the cities which Bob has on his hosting city list. Click on "Review" button in front of cities to see and write a review for that city
+3. A city can have multiple reviews which will be listed on this page
 
 ### Use Case 4: Searching a third party API and display summary results
 To test use case 4 follow these steps:
@@ -55,4 +67,3 @@ To test cascading delete follow these steps:
 3. Search cities and add them to the wish list
 4. Go to profile page and click unregister to delete entry for Alice
 5. Log in as Bob to check that Alice is now removed from Followers list of Bob. Also, reviews given by/for Alice are also removed
-
