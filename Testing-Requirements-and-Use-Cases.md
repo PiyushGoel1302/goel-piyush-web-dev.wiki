@@ -54,7 +54,7 @@ To test use case 5 follow these steps:
 3. Enter name of city to get list of Top 30 places of interest in that city
 
 ### Use Case 6: Profile view providing access to user information and access to all data related to the user
-To test use case 5 follow these steps:
+To test use case 6 follow these steps:
 1. Log in as Alice/Bob
 2. Go to "Review" tab at the top of the profile page to access all the reviews related to user
 3. Toggle between "Review for you/Review by you" button to see all reviews user had provided or other users have given for the user
